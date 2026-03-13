@@ -13,7 +13,7 @@ print("Custos", custo)
 print("Lucro", lucro)
 
 mensagem = "O faturamento da loja foi 2100"
-teve_lucro = True
+teve_lucro = True #Boolean
 
 margem_lucro = lucro / faturamento
 print("Margem", margem_lucro)
